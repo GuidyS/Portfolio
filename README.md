@@ -16,4 +16,4 @@ npm run build
 npm run preview
 ```
 
-เว็บที่เผยแพร่: https://portfolio-git-main-guidys-projects.vercel.app/
+เว็บที่เผยแพร่: https://portfolio-pi-eight-ue970sv9y5.vercel.app/
